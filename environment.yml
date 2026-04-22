@@ -1,0 +1,29 @@
+name: marimo-pdal-env
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.11
+
+  # core
+  - numpy
+  - pandas
+  - scipy
+
+  # PDAL + geo
+  - pdal
+  - python-pdal
+  - gdal
+  - geopandas
+  - shapely
+  - rasterio
+  - pyproj
+  - pyogrio
+  - laspy
+
+  # viz + notebook
+  - matplotlib
+  - marimo
+  - ipython
+  - jupyterlab

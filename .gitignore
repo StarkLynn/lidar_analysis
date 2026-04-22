@@ -1,0 +1,4 @@
+.env
+*.las
+*.laz
+__pycache__/
